@@ -32,6 +32,9 @@ interface TutorBody {
 // POST /api/tutor — the online AI remedial teacher (OpenRouter free models).
 // Speaks the student's language, grade 4-5 level, max ~110 words.
 export async function POST(req: NextRequest) {
+  if (!process.env.OPENROUTER_API_KEY?.trim()) {
+    return NextResponse.json({ error: "AI is not configured" }, { status: 503 });
+  }
   let body: TutorBody;
   try {
     body = (await req.json()) as TutorBody;

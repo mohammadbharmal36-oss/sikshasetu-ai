@@ -1,0 +1,1236 @@
+{
+  "id": "fractions",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+    "en": "Fractions",
+    "hi": "भिन्न",
+    "gu": "અપૂર્ણાંક",
+    "ta": "பின்னங்கள்"
+  },
+  "description": {
+    "en": "Compare and add fractions",
+    "hi": "भिन्नों की तुलना और जोड़",
+    "gu": "અપૂર્ણાંકની સરખામણી અને સરવાળો",
+    "ta": "பின்னங்களை ஒப்பிட்டுக் கூட்டுதல்"
+  },
+  "concepts": [
+    {
+      "id": "div-share",
+      "name": {
+        "en": "Sharing",
+        "hi": "बँटवारा",
+        "gu": "વહેંચણી",
+        "ta": "பகிர்வு"
+      },
+      "prereq": [],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "Sharing",
+          "hi": "बँटवारा",
+          "gu": "વહેંચણી",
+          "ta": "பகிர்வு"
+        },
+        "steps": [
+          {
+            "en": "Make equal groups",
+            "hi": "बराबर समूह बनाओ",
+            "gu": "સરખા જૂથ બનાવો",
+            "ta": "சம குழுக்களாகப் பிரி"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Make equal groups",
+        "hi": "बराबर समूह बनाओ",
+        "gu": "સરખા જૂથ બનાવો",
+        "ta": "சம குழுக்களாகப் பிரி"
+      },
+      "questions": [
+        {
+          "id": "div-share-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "8 ÷ 2 = ?",
+            "hi": "8 ÷ 2 = ?",
+            "gu": "8 ÷ 2 = ?",
+            "ta": "8 ÷ 2 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "8",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "6",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "2",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "4",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Make equal groups",
+            "hi": "बराबर समूह बनाओ",
+            "gu": "સરખા જૂથ બનાવો",
+            "ta": "சம குழுக்களாகப் பிரி"
+          }
+        },
+        {
+          "id": "div-share-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "12 ÷ 3 = ?",
+            "hi": "12 ÷ 3 = ?",
+            "gu": "12 ÷ 3 = ?",
+            "ta": "12 ÷ 3 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "3",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "4",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "6",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "9",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Make equal groups",
+            "hi": "बराबर समूह बनाओ",
+            "gu": "સરખા જૂથ બનાવો",
+            "ta": "சம குழுக்களாகப் பிரி"
+          }
+        },
+        {
+          "id": "div-share-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "15 ÷ 5 = ?",
+            "hi": "15 ÷ 5 = ?",
+            "gu": "15 ÷ 5 = ?",
+            "ta": "15 ÷ 5 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "10",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "2",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "5",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Make equal groups",
+            "hi": "बराबर समूह बनाओ",
+            "gu": "સરખા જૂથ બનાવો",
+            "ta": "சம குழுக்களாகப் பிரி"
+          }
+        }
+      ]
+    },
+    {
+      "id": "part-whole",
+      "name": {
+        "en": "Equal parts",
+        "hi": "बराबर भाग",
+        "gu": "સરખા ભાગ",
+        "ta": "சம பாகங்கள்"
+      },
+      "prereq": [
+        "div-share"
+      ],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "Equal parts",
+          "hi": "बराबर भाग",
+          "gu": "સરખા ભાગ",
+          "ta": "சம பாகங்கள்"
+        },
+        "steps": [
+          {
+            "en": "Count all equal parts",
+            "hi": "सभी बराबर भाग गिनो",
+            "gu": "બધા સરખા ભાગ ગણો",
+            "ta": "அனைத்து சம பாகங்களையும் எண்ணு"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Count all equal parts",
+        "hi": "सभी बराबर भाग गिनो",
+        "gu": "બધા સરખા ભાગ ગણો",
+        "ta": "அனைத்து சம பாகங்களையும் எண்ணு"
+      },
+      "questions": [
+        {
+          "id": "part-whole-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "1/2 × 8 = ?",
+            "hi": "1/2 × 8 = ?",
+            "gu": "1/2 × 8 = ?",
+            "ta": "1/2 × 8 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "4",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "2",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "6",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "8",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Count all equal parts",
+            "hi": "सभी बराबर भाग गिनो",
+            "gu": "બધા સરખા ભાગ ગણો",
+            "ta": "அனைத்து சம பாகங்களையும் எண்ணு"
+          }
+        },
+        {
+          "id": "part-whole-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "1/3 × 9 = ?",
+            "hi": "1/3 × 9 = ?",
+            "gu": "1/3 × 9 = ?",
+            "ta": "1/3 × 9 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "9",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "1",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "6",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Count all equal parts",
+            "hi": "सभी बराबर भाग गिनो",
+            "gu": "બધા સરખા ભાગ ગણો",
+            "ta": "அனைத்து சம பாகங்களையும் எண்ணு"
+          }
+        },
+        {
+          "id": "part-whole-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "1/4 × 20 = ?",
+            "hi": "1/4 × 20 = ?",
+            "gu": "1/4 × 20 = ?",
+            "ta": "1/4 × 20 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "4",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "8",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "10",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "5",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Count all equal parts",
+            "hi": "सभी बराबर भाग गिनो",
+            "gu": "બધા સરખા ભાગ ગણો",
+            "ta": "அனைத்து சம பாகங்களையும் எண்ணு"
+          }
+        }
+      ]
+    },
+    {
+      "id": "frac-read",
+      "name": {
+        "en": "Reading fractions",
+        "hi": "भिन्न पढ़ना",
+        "gu": "અપૂર્ણાંક વાંચન",
+        "ta": "பின்னங்களைப் படித்தல்"
+      },
+      "prereq": [
+        "part-whole"
+      ],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "Reading fractions",
+          "hi": "भिन्न पढ़ना",
+          "gu": "અપૂર્ણાંક વાંચન",
+          "ta": "பின்னங்களைப் படித்தல்"
+        },
+        "steps": [
+          {
+            "en": "Count the filled squares",
+            "hi": "भरे वर्ग गिनो",
+            "gu": "ભરેલા ચોરસ ગણો",
+            "ta": "நிறமிட்ட சதுரங்களை எண்ணு"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Count the filled squares",
+        "hi": "भरे वर्ग गिनो",
+        "gu": "ભરેલા ચોરસ ગણો",
+        "ta": "நிறமிட்ட சதுரங்களை எண்ணு"
+      },
+      "questions": [
+        {
+          "id": "frac-read-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "■□□ = ?",
+            "hi": "■□□ = ?",
+            "gu": "■□□ = ?",
+            "ta": "■□□ = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "2/3",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "1/3",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "1/2",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3/3",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Count the filled squares",
+            "hi": "भरे वर्ग गिनो",
+            "gu": "ભરેલા ચોરસ ગણો",
+            "ta": "நிறமிட்ட சதுரங்களை எண்ணு"
+          }
+        },
+        {
+          "id": "frac-read-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "■■□□□ = ?",
+            "hi": "■■□□□ = ?",
+            "gu": "■■□□□ = ?",
+            "ta": "■■□□□ = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "2/3",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "2/5",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "1/5",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3/5",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Count the filled squares",
+            "hi": "भरे वर्ग गिनो",
+            "gu": "ભરેલા ચોરસ ગણો",
+            "ta": "நிறமிட்ட சதுரங்களை எண்ணு"
+          }
+        },
+        {
+          "id": "frac-read-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "■■■□ = ?",
+            "hi": "■■■□ = ?",
+            "gu": "■■■□ = ?",
+            "ta": "■■■□ = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "1/3",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "4/3",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3/4",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "1/4",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Count the filled squares",
+            "hi": "भरे वर्ग गिनो",
+            "gu": "ભરેલા ચોરસ ગણો",
+            "ta": "நிறமிட்ட சதுரங்களை எண்ணு"
+          }
+        }
+      ]
+    },
+    {
+      "id": "like-add",
+      "name": {
+        "en": "Like fractions",
+        "hi": "समान हर",
+        "gu": "સરખા છેદ",
+        "ta": "ஒத்த பின்னங்கள்"
+      },
+      "prereq": [
+        "frac-read"
+      ],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "Like fractions",
+          "hi": "समान हर",
+          "gu": "સરખા છેદ",
+          "ta": "ஒத்த பின்னங்கள்"
+        },
+        "steps": [
+          {
+            "en": "Keep the denominator",
+            "hi": "हर वही रखो",
+            "gu": "છેદ સમાન રાખો",
+            "ta": "பகுதியை மாற்றாதே"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Keep the denominator",
+        "hi": "हर वही रखो",
+        "gu": "છેદ સમાન રાખો",
+        "ta": "பகுதியை மாற்றாதே"
+      },
+      "questions": [
+        {
+          "id": "like-add-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "1/5 + 2/5 = ?",
+            "hi": "1/5 + 2/5 = ?",
+            "gu": "1/5 + 2/5 = ?",
+            "ta": "1/5 + 2/5 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "2/5",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3/5",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "1/5",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3/10",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Keep the denominator",
+            "hi": "हर वही रखो",
+            "gu": "છેદ સમાન રાખો",
+            "ta": "பகுதியை மாற்றாதே"
+          }
+        },
+        {
+          "id": "like-add-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "2/7 + 3/7 = ?",
+            "hi": "2/7 + 3/7 = ?",
+            "gu": "2/7 + 3/7 = ?",
+            "ta": "2/7 + 3/7 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "5/14",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "1/7",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "5/7",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "6/7",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Keep the denominator",
+            "hi": "हर वही रखो",
+            "gu": "છેદ સમાન રાખો",
+            "ta": "பகுதியை மாற்றாதே"
+          }
+        },
+        {
+          "id": "like-add-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "3/8 + 4/8 = ?",
+            "hi": "3/8 + 4/8 = ?",
+            "gu": "3/8 + 4/8 = ?",
+            "ta": "3/8 + 4/8 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "5/8",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "7/8",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "1/8",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "7/16",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Keep the denominator",
+            "hi": "हर वही रखो",
+            "gu": "છેદ સમાન રાખો",
+            "ta": "பகுதியை மாற்றாதே"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lcm",
+      "name": {
+        "en": "LCM",
+        "hi": "लघुत्तम समापवर्त्य",
+        "gu": "લઘુતમ સામાન્ય અવયવી",
+        "ta": "மீச்சிறு பொது மடங்கு"
+      },
+      "prereq": [
+        "div-share"
+      ],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "LCM",
+          "hi": "लघुत्तम समापवर्त्य",
+          "gu": "લઘુતમ સામાન્ય અવયવી",
+          "ta": "மீச்சிறு பொது மடங்கு"
+        },
+        "steps": [
+          {
+            "en": "List multiples of both numbers",
+            "hi": "दोनों के गुणज लिखो",
+            "gu": "બંનેના ગુણજ લખો",
+            "ta": "இரண்டின் மடங்குகளையும் எழுது"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "List multiples of both numbers",
+        "hi": "दोनों के गुणज लिखो",
+        "gu": "બંનેના ગુણજ લખો",
+        "ta": "இரண்டின் மடங்குகளையும் எழுது"
+      },
+      "questions": [
+        {
+          "id": "lcm-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "LCM(2, 3) = ?",
+            "hi": "LCM(2, 3) = ?",
+            "gu": "LCM(2, 3) = ?",
+            "ta": "LCM(2, 3) = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "12",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "5",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "6",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "3",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "List multiples of both numbers",
+            "hi": "दोनों के गुणज लिखो",
+            "gu": "બંનેના ગુણજ લખો",
+            "ta": "இரண்டின் மடங்குகளையும் எழுது"
+          }
+        },
+        {
+          "id": "lcm-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "LCM(4, 6) = ?",
+            "hi": "LCM(4, 6) = ?",
+            "gu": "LCM(4, 6) = ?",
+            "ta": "LCM(4, 6) = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "12",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "24",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "10",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "2",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "List multiples of both numbers",
+            "hi": "दोनों के गुणज लिखो",
+            "gu": "બંનેના ગુણજ લખો",
+            "ta": "இரண்டின் மடங்குகளையும் எழுது"
+          }
+        },
+        {
+          "id": "lcm-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "LCM(6, 9) = ?",
+            "hi": "LCM(6, 9) = ?",
+            "gu": "LCM(6, 9) = ?",
+            "ta": "LCM(6, 9) = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "54",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "15",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "18",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "List multiples of both numbers",
+            "hi": "दोनों के गुणज लिखो",
+            "gu": "બંનેના ગુણજ લખો",
+            "ta": "இரண்டின் மடங்குகளையும் எழுது"
+          }
+        }
+      ]
+    },
+    {
+      "id": "equiv",
+      "name": {
+        "en": "Equivalent fractions",
+        "hi": "समतुल्य भिन्न",
+        "gu": "સમકક્ષ અપૂર્ણાંક",
+        "ta": "சமான பின்னங்கள்"
+      },
+      "prereq": [
+        "frac-read"
+      ],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "Equivalent fractions",
+          "hi": "समतुल्य भिन्न",
+          "gu": "સમકક્ષ અપૂર્ણાંક",
+          "ta": "சமான பின்னங்கள்"
+        },
+        "steps": [
+          {
+            "en": "Multiply both terms equally",
+            "hi": "दोनों को एक ही संख्या से गुणा करो",
+            "gu": "બંનેને સમાન સંખ્યાથી ગુણો",
+            "ta": "இரண்டையும் ஒரே எண்ணால் பெருக்கு"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Multiply both terms equally",
+        "hi": "दोनों को एक ही संख्या से गुणा करो",
+        "gu": "બંનેને સમાન સંખ્યાથી ગુણો",
+        "ta": "இரண்டையும் ஒரே எண்ணால் பெருக்கு"
+      },
+      "questions": [
+        {
+          "id": "equiv-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "1/2 = ?/4",
+            "hi": "1/2 = ?/4",
+            "gu": "1/2 = ?/4",
+            "ta": "1/2 = ?/4"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "1",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "2",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "4",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Multiply both terms equally",
+            "hi": "दोनों को एक ही संख्या से गुणा करो",
+            "gu": "બંનેને સમાન સંખ્યાથી ગુણો",
+            "ta": "இரண்டையும் ஒரே எண்ணால் பெருக்கு"
+          }
+        },
+        {
+          "id": "equiv-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "2/3 = ?/9",
+            "hi": "2/3 = ?/9",
+            "gu": "2/3 = ?/9",
+            "ta": "2/3 = ?/9"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "8",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "4",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "6",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Multiply both terms equally",
+            "hi": "दोनों को एक ही संख्या से गुणा करो",
+            "gu": "બંનેને સમાન સંખ્યાથી ગુણો",
+            "ta": "இரண்டையும் ஒரே எண்ணால் பெருக்கு"
+          }
+        },
+        {
+          "id": "equiv-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "3/5 = ?/20",
+            "hi": "3/5 = ?/20",
+            "gu": "3/5 = ?/20",
+            "ta": "3/5 = ?/20"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "12",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "15",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "6",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "9",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Multiply both terms equally",
+            "hi": "दोनों को एक ही संख्या से गुणा करो",
+            "gu": "બંનેને સમાન સંખ્યાથી ગુણો",
+            "ta": "இரண்டையும் ஒரே எண்ணால் பெருக்கு"
+          }
+        }
+      ]
+    },
+    {
+      "id": "frac-compare",
+      "name": {
+        "en": "Comparison",
+        "hi": "तुलना",
+        "gu": "સરખામણી",
+        "ta": "ஒப்பீடு"
+      },
+      "prereq": [
+        "equiv"
+      ],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "Comparison",
+          "hi": "तुलना",
+          "gu": "સરખામણી",
+          "ta": "ஒப்பீடு"
+        },
+        "steps": [
+          {
+            "en": "Use a common denominator",
+            "hi": "हर समान करो",
+            "gu": "છેદ સરખા કરો",
+            "ta": "பொதுப் பகுதியைப் பயன்படுத்து"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Use a common denominator",
+        "hi": "हर समान करो",
+        "gu": "છેદ સરખા કરો",
+        "ta": "பொதுப் பகுதியைப் பயன்படுத்து"
+      },
+      "questions": [
+        {
+          "id": "frac-compare-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "1/4 ? 3/4",
+            "hi": "1/4 ? 3/4",
+            "gu": "1/4 ? 3/4",
+            "ta": "1/4 ? 3/4"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "<",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "=",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": ">",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Use a common denominator",
+            "hi": "हर समान करो",
+            "gu": "છેદ સરખા કરો",
+            "ta": "பொதுப் பகுதியைப் பயன்படுத்து"
+          }
+        },
+        {
+          "id": "frac-compare-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "2/3 ? 1/2",
+            "hi": "2/3 ? 1/2",
+            "gu": "2/3 ? 1/2",
+            "ta": "2/3 ? 1/2"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "=",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "<",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": ">",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Use a common denominator",
+            "hi": "हर समान करो",
+            "gu": "છેદ સરખા કરો",
+            "ta": "பொதுப் பகுதியைப் பயன்படுத்து"
+          }
+        },
+        {
+          "id": "frac-compare-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "3/6 ? 2/4",
+            "hi": "3/6 ? 2/4",
+            "gu": "3/6 ? 2/4",
+            "ta": "3/6 ? 2/4"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "=",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": ">",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "<",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Use a common denominator",
+            "hi": "हर समान करो",
+            "gu": "છેદ સરખા કરો",
+            "ta": "பொதுப் பகுதியைப் பயன்படுத்து"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unlike-add",
+      "name": {
+        "en": "Unlike fractions",
+        "hi": "असमान हर",
+        "gu": "અલગ છેદ",
+        "ta": "வேறுபட்ட பகுதிகள்"
+      },
+      "prereq": [
+        "like-add",
+        "lcm",
+        "equiv"
+      ],
+      "goal": true,
+      "remedial": {
+        "title": {
+          "en": "Unlike fractions",
+          "hi": "असमान हर",
+          "gu": "અલગ છેદ",
+          "ta": "வேறுபட்ட பகுதிகள்"
+        },
+        "steps": [
+          {
+            "en": "Match denominators first",
+            "hi": "पहले हर समान करो",
+            "gu": "પહેલા છેદ સરખા કરો",
+            "ta": "முதலில் பகுதிகளைச் சமமாக்கு"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Match denominators first",
+        "hi": "पहले हर समान करो",
+        "gu": "પહેલા છેદ સરખા કરો",
+        "ta": "முதலில் பகுதிகளைச் சமமாக்கு"
+      },
+      "questions": [
+        {
+          "id": "unlike-add-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "1/2 + 1/4 = ?",
+            "hi": "1/2 + 1/4 = ?",
+            "gu": "1/2 + 1/4 = ?",
+            "ta": "1/2 + 1/4 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "2/6",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "1",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "1/4",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3/4",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Match denominators first",
+            "hi": "पहले हर समान करो",
+            "gu": "પહેલા છેદ સરખા કરો",
+            "ta": "முதலில் பகுதிகளைச் சமமாக்கு"
+          }
+        },
+        {
+          "id": "unlike-add-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "1/3 + 1/2 = ?",
+            "hi": "1/3 + 1/2 = ?",
+            "gu": "1/3 + 1/2 = ?",
+            "ta": "1/3 + 1/2 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "5/6",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "1/6",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "2/3",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "2/5",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Match denominators first",
+            "hi": "पहले हर समान करो",
+            "gu": "પહેલા છેદ સરખા કરો",
+            "ta": "முதலில் பகுதிகளைச் சமமாக்கு"
+          }
+        },
+        {
+          "id": "unlike-add-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "2/3 + 1/4 = ?",
+            "hi": "2/3 + 1/4 = ?",
+            "gu": "2/3 + 1/4 = ?",
+            "ta": "2/3 + 1/4 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "1",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "5/12",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "11/12",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "3/7",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Match denominators first",
+            "hi": "पहले हर समान करो",
+            "gu": "પહેલા છેદ સરખા કરો",
+            "ta": "முதலில் பகுதிகளைச் சமமாக்கு"
+          }
+        }
+      ]
+    }
+  ]
+}

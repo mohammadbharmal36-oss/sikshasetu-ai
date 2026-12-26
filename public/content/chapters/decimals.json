@@ -1,0 +1,619 @@
+{
+  "id": "decimals",
+  "grade": 5,
+  "subject": "math",
+  "title": {
+    "en": "Decimals",
+    "hi": "दशमलव",
+    "gu": "દશાંશ",
+    "ta": "தசமங்கள்"
+  },
+  "description": {
+    "en": "Place values and addition",
+    "hi": "स्थान मान और जोड़",
+    "gu": "સ્થાન કિંમત અને સરવાળો",
+    "ta": "இட மதிப்பும் கூட்டலும்"
+  },
+  "concepts": [
+    {
+      "id": "place-value",
+      "name": {
+        "en": "Tenths",
+        "hi": "दशांश",
+        "gu": "દશમો ભાગ",
+        "ta": "பத்தில் ஒன்று"
+      },
+      "prereq": [],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "Tenths",
+          "hi": "दशांश",
+          "gu": "દશમો ભાગ",
+          "ta": "பத்தில் ஒன்று"
+        },
+        "steps": [
+          {
+            "en": "Move one place left when multiplying by ten",
+            "hi": "दस से गुणा करने पर अंक एक स्थान बाएँ जाते हैं",
+            "gu": "દસથી ગુણતાં અંક એક સ્થાન ડાબે જાય છે",
+            "ta": "பத்தால் பெருக்கினால் இலக்கங்கள் இடப்புறம் நகரும்"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Move one place left when multiplying by ten",
+        "hi": "दस से गुणा करने पर अंक एक स्थान बाएँ जाते हैं",
+        "gu": "દસથી ગુણતાં અંક એક સ્થાન ડાબે જાય છે",
+        "ta": "பத்தால் பெருக்கினால் இலக்கங்கள் இடப்புறம் நகரும்"
+      },
+      "questions": [
+        {
+          "id": "place-value-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "0.2 × 10 = ?",
+            "hi": "0.2 × 10 = ?",
+            "gu": "0.2 × 10 = ?",
+            "ta": "0.2 × 10 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "0.2",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "20",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "2",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "0.02",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Move one place left when multiplying by ten",
+            "hi": "दस से गुणा करने पर अंक एक स्थान बाएँ जाते हैं",
+            "gu": "દસથી ગુણતાં અંક એક સ્થાન ડાબે જાય છે",
+            "ta": "பத்தால் பெருக்கினால் இலக்கங்கள் இடப்புறம் நகரும்"
+          }
+        },
+        {
+          "id": "place-value-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "0.7 × 10 = ?",
+            "hi": "0.7 × 10 = ?",
+            "gu": "0.7 × 10 = ?",
+            "ta": "0.7 × 10 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "70",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "0.07",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "7",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "0.7",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Move one place left when multiplying by ten",
+            "hi": "दस से गुणा करने पर अंक एक स्थान बाएँ जाते हैं",
+            "gu": "દસથી ગુણતાં અંક એક સ્થાન ડાબે જાય છે",
+            "ta": "பத்தால் பெருக்கினால் இலக்கங்கள் இடப்புறம் நகரும்"
+          }
+        },
+        {
+          "id": "place-value-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "1.5 × 10 = ?",
+            "hi": "1.5 × 10 = ?",
+            "gu": "1.5 × 10 = ?",
+            "ta": "1.5 × 10 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "0.15",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "1.5",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "150",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "15",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Move one place left when multiplying by ten",
+            "hi": "दस से गुणा करने पर अंक एक स्थान बाएँ जाते हैं",
+            "gu": "દસથી ગુણતાં અંક એક સ્થાન ડાબે જાય છે",
+            "ta": "பத்தால் பெருக்கினால் இலக்கங்கள் இடப்புறம் நகரும்"
+          }
+        }
+      ]
+    },
+    {
+      "id": "frac-dec",
+      "name": {
+        "en": "Conversion",
+        "hi": "रूपांतरण",
+        "gu": "રૂપાંતર",
+        "ta": "மாற்றம்"
+      },
+      "prereq": [
+        "place-value"
+      ],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "Conversion",
+          "hi": "रूपांतरण",
+          "gu": "રૂપાંતર",
+          "ta": "மாற்றம்"
+        },
+        "steps": [
+          {
+            "en": "Write tenths or hundredths",
+            "hi": "दशांश या शतांश लिखो",
+            "gu": "દશાંશ કે શતાંશ લખો",
+            "ta": "பத்து அல்லது நூறு பகுதிகளாக எழுது"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Write tenths or hundredths",
+        "hi": "दशांश या शतांश लिखो",
+        "gu": "દશાંશ કે શતાંશ લખો",
+        "ta": "பத்து அல்லது நூறு பகுதிகளாக எழுது"
+      },
+      "questions": [
+        {
+          "id": "frac-dec-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "3/10 = ?",
+            "hi": "3/10 = ?",
+            "gu": "3/10 = ?",
+            "ta": "3/10 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "30",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "0.3",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "0.03",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "3",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Write tenths or hundredths",
+            "hi": "दशांश या शतांश लिखो",
+            "gu": "દશાંશ કે શતાંશ લખો",
+            "ta": "பத்து அல்லது நூறு பகுதிகளாக எழுது"
+          }
+        },
+        {
+          "id": "frac-dec-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "25/100 = ?",
+            "hi": "25/100 = ?",
+            "gu": "25/100 = ?",
+            "ta": "25/100 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "0.025",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "2.5",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "25",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "0.25",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Write tenths or hundredths",
+            "hi": "दशांश या शतांश लिखो",
+            "gu": "દશાંશ કે શતાંશ લખો",
+            "ta": "பத்து அல்லது நூறு பகுதிகளாக எழுது"
+          }
+        },
+        {
+          "id": "frac-dec-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "1/2 = ?",
+            "hi": "1/2 = ?",
+            "gu": "1/2 = ?",
+            "ta": "1/2 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "0.2",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "0.12",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "0.5",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "1.2",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Write tenths or hundredths",
+            "hi": "दशांश या शतांश लिखो",
+            "gu": "દશાંશ કે શતાંશ લખો",
+            "ta": "பத்து அல்லது நூறு பகுதிகளாக எழுது"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dec-compare",
+      "name": {
+        "en": "Comparison",
+        "hi": "तुलना",
+        "gu": "સરખામણી",
+        "ta": "ஒப்பீடு"
+      },
+      "prereq": [
+        "place-value"
+      ],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "Comparison",
+          "hi": "तुलना",
+          "gu": "સરખામણી",
+          "ta": "ஒப்பீடு"
+        },
+        "steps": [
+          {
+            "en": "Align decimal points",
+            "hi": "दशमलव बिंदु मिलाओ",
+            "gu": "દશાંશ બિંદુ સરખાં ગોઠવો",
+            "ta": "தசமப் புள்ளிகளை நேராக வை"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Align decimal points",
+        "hi": "दशमलव बिंदु मिलाओ",
+        "gu": "દશાંશ બિંદુ સરખાં ગોઠવો",
+        "ta": "தசமப் புள்ளிகளை நேராக வை"
+      },
+      "questions": [
+        {
+          "id": "dec-compare-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "0.3 ? 0.5",
+            "hi": "0.3 ? 0.5",
+            "gu": "0.3 ? 0.5",
+            "ta": "0.3 ? 0.5"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "<",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": ">",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "=",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Align decimal points",
+            "hi": "दशमलव बिंदु मिलाओ",
+            "gu": "દશાંશ બિંદુ સરખાં ગોઠવો",
+            "ta": "தசமப் புள்ளிகளை நேராக வை"
+          }
+        },
+        {
+          "id": "dec-compare-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "0.6 ? 0.60",
+            "hi": "0.6 ? 0.60",
+            "gu": "0.6 ? 0.60",
+            "ta": "0.6 ? 0.60"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "=",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": ">",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "<",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Align decimal points",
+            "hi": "दशमलव बिंदु मिलाओ",
+            "gu": "દશાંશ બિંદુ સરખાં ગોઠવો",
+            "ta": "தசமப் புள்ளிகளை நேராக வை"
+          }
+        },
+        {
+          "id": "dec-compare-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "0.8 ? 0.79",
+            "hi": "0.8 ? 0.79",
+            "gu": "0.8 ? 0.79",
+            "ta": "0.8 ? 0.79"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "<",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": ">",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "=",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Align decimal points",
+            "hi": "दशमलव बिंदु मिलाओ",
+            "gu": "દશાંશ બિંદુ સરખાં ગોઠવો",
+            "ta": "தசமப் புள்ளிகளை நேராக வை"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dec-add",
+      "name": {
+        "en": "Addition",
+        "hi": "जोड़",
+        "gu": "સરવાળો",
+        "ta": "கூட்டல்"
+      },
+      "prereq": [
+        "frac-dec",
+        "dec-compare"
+      ],
+      "goal": true,
+      "remedial": {
+        "title": {
+          "en": "Addition",
+          "hi": "जोड़",
+          "gu": "સરવાળો",
+          "ta": "கூட்டல்"
+        },
+        "steps": [
+          {
+            "en": "Add matching places",
+            "hi": "समान स्थान के अंक जोड़ो",
+            "gu": "સરખા સ્થાનના અંક ઉમેરો",
+            "ta": "ஒரே இட மதிப்புகளைக் கூட்டு"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Add matching places",
+        "hi": "समान स्थान के अंक जोड़ो",
+        "gu": "સરખા સ્થાનના અંક ઉમેરો",
+        "ta": "ஒரே இட மதிப்புகளைக் கூட்டு"
+      },
+      "questions": [
+        {
+          "id": "dec-add-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "0.2 + 0.3 = ?",
+            "hi": "0.2 + 0.3 = ?",
+            "gu": "0.2 + 0.3 = ?",
+            "ta": "0.2 + 0.3 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "0.05",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "0.23",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "5",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "0.5",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Add matching places",
+            "hi": "समान स्थान के अंक जोड़ो",
+            "gu": "સરખા સ્થાનના અંક ઉમેરો",
+            "ta": "ஒரே இட மதிப்புகளைக் கூட்டு"
+          }
+        },
+        {
+          "id": "dec-add-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "1.2 + 0.05 = ?",
+            "hi": "1.2 + 0.05 = ?",
+            "gu": "1.2 + 0.05 = ?",
+            "ta": "1.2 + 0.05 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "1.205",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "1.07",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "1.25",
+              "correct": true
+            },
+            {
+              "text": null,
+              "value": "1.7",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Add matching places",
+            "hi": "समान स्थान के अंक जोड़ो",
+            "gu": "સરખા સ્થાનના અંક ઉમેરો",
+            "ta": "ஒரே இட மதிப்புகளைக் கூட்டு"
+          }
+        },
+        {
+          "id": "dec-add-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "0.75 + 0.35 = ?",
+            "hi": "0.75 + 0.35 = ?",
+            "gu": "0.75 + 0.35 = ?",
+            "ta": "0.75 + 0.35 = ?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": null,
+              "value": "0.1",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "1.01",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "0.11",
+              "correct": false
+            },
+            {
+              "text": null,
+              "value": "1.1",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Add matching places",
+            "hi": "समान स्थान के अंक जोड़ो",
+            "gu": "સરખા સ્થાનના અંક ઉમેરો",
+            "ta": "ஒரே இட மதிப்புகளைக் கூட்டு"
+          }
+        }
+      ]
+    }
+  ]
+}

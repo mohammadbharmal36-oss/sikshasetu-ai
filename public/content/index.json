@@ -1,0 +1,65 @@
+{
+  "version": "1.0",
+  "chapters": [
+    {
+      "id": "fractions",
+      "grade": 5,
+      "subject": "math",
+      "title": {
+        "en": "Fractions",
+        "hi": "भिन्न",
+        "gu": "અપૂર્ણાંક",
+        "ta": "பின்னங்கள்"
+      },
+      "description": {
+        "en": "Compare and add fractions",
+        "hi": "भिन्नों की तुलना और जोड़",
+        "gu": "અપૂર્ણાંકની સરખામણી અને સરવાળો",
+        "ta": "பின்னங்களை ஒப்பிட்டுக் கூட்டுதல்"
+      },
+      "conceptCount": 8,
+      "questionCount": 24,
+      "estMinutes": 24
+    },
+    {
+      "id": "decimals",
+      "grade": 5,
+      "subject": "math",
+      "title": {
+        "en": "Decimals",
+        "hi": "दशमलव",
+        "gu": "દશાંશ",
+        "ta": "தசமங்கள்"
+      },
+      "description": {
+        "en": "Place values and addition",
+        "hi": "स्थान मान और जोड़",
+        "gu": "સ્થાન કિંમત અને સરવાળો",
+        "ta": "இட மதிப்பும் கூட்டலும்"
+      },
+      "conceptCount": 4,
+      "questionCount": 12,
+      "estMinutes": 12
+    },
+    {
+      "id": "water",
+      "grade": 5,
+      "subject": "science",
+      "title": {
+        "en": "Water",
+        "hi": "जल",
+        "gu": "પાણી",
+        "ta": "நீர்"
+      },
+      "description": {
+        "en": "Follow a drop of water",
+        "hi": "जल की यात्रा",
+        "gu": "પાણીની સફર",
+        "ta": "நீரின் பயணம்"
+      },
+      "conceptCount": 3,
+      "questionCount": 9,
+      "estMinutes": 9
+    }
+  ]
+}

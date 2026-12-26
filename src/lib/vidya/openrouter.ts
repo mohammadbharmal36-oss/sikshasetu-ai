@@ -3,7 +3,7 @@
 // is rate-limited (429) or errors, the next free model in the chain is tried.
 // The API key lives server-side only — it is never shipped to the browser.
 
-const API_KEY = process.env.OPENROUTER_API_KEY ?? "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";
+const API_KEY = process.env.OPENROUTER_API_KEY?.trim();
 const API_URL = "https://openrouter.ai/api/v1/chat/completions";
 
 // Free models, ordered by preference. All verified available on the free tier.
@@ -70,6 +70,7 @@ export async function callOpenRouter(
   messages: ChatMessage[],
   opts: { maxTokens?: number; temperature?: number; overallTimeoutMs?: number } = {}
 ): Promise<LlmResult> {
+  if (!API_KEY) throw new Error("OPENROUTER_API_KEY is not configured");
   const { maxTokens = 500, temperature = 0.7, overallTimeoutMs = 26000 } = opts;
   const deadline = Date.now() + overallTimeoutMs;
 

@@ -2,21 +2,30 @@
 
 A multilingual classroom demo with adaptive practice, voice support and a teacher dashboard. Students can work in English, Hindi, Gujarati or Tamil.
 
-> **Source snapshot** — This checkout contains only `src/`. It lacks the package manifest, lockfile, build configuration and public assets. The steps below reconstruct a development shell. Exact original dependency versions are unknown.
+## Run locally
 
-## Prepare a local demo
-
-1. Use Node.js 22.12+ and npm. From the repository root create a sibling Next.js App Router project with TypeScript, Tailwind CSS 4, a `src/` directory and the `@/*` alias. The commands below use a POSIX shell and a fresh destination.
+Use Node.js 22 or 24 with npm. From the repository root run
 
 ```sh
-npx create-next-app@latest ../sikshasetu-local --ts --tailwind --app --src-dir --import-alias "@/*" --use-npm --yes
-cp -R src/. ../sikshasetu-local/src/
-cd ../sikshasetu-local
-npm install @radix-ui/react-dropdown-menu @radix-ui/react-slot @radix-ui/react-tabs @radix-ui/react-toast class-variance-authority clsx lucide-react tailwind-merge tw-animate-css zustand
+npm ci
+npm run dev
 ```
 
-2. Before starting the server, remove the hardcoded fallback in [openrouter.ts](src/lib/vidya/openrouter.ts) in the local copy. Treat the committed credential as compromised. Its owner should revoke it. Set the declaration to `const API_KEY = process.env.OPENROUTER_API_KEY ?? "";` and supply a fresh server-only key in `.env.local` for AI requests. Never commit that file.
-3. Run `npm run dev` and open the URL printed by Next.js. The manifest and icons referenced in [layout.tsx](src/app/layout.tsx) are missing. Restore those assets before testing installation or deploying.
+Open http://localhost:3000. To enable AI generation and tutoring, copy `.env.example` to `.env.local`, set `OPENROUTER_API_KEY` to a fresh server-side key and restart. Revoke any previously committed credential. Never expose it through a public environment variable. Without a key, both AI routes return HTTP 503 and the bundled practice questions remain available.
+
+## Production check
+
+Stop the development server, then run
+
+```sh
+npm run typecheck
+npm run build
+npm start
+```
+
+The production service worker caches the app shell. Download a chapter while online before testing offline practice. This demo has no provider usage controls. Restrict access and add request limits before enabling a paid key on a public deployment.
+
+The original repository omitted its build metadata and lesson files. This version uses Next.js 16 and Tailwind CSS 4 with newly authored Grade 5 [sample chapters](public/content/chapters/) covering 15 concepts. Review translations and learning content before classroom use. Keep the [chapter index](public/content/index.json) in sync when changing lessons.
 
 ## Check the learning flow
 

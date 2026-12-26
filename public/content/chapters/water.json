@@ -1,0 +1,569 @@
+{
+  "id": "water",
+  "grade": 5,
+  "subject": "science",
+  "title": {
+    "en": "Water",
+    "hi": "जल",
+    "gu": "પાણી",
+    "ta": "நீர்"
+  },
+  "description": {
+    "en": "Follow a drop of water",
+    "hi": "जल की यात्रा",
+    "gu": "પાણીની સફર",
+    "ta": "நீரின் பயணம்"
+  },
+  "concepts": [
+    {
+      "id": "states-water",
+      "name": {
+        "en": "States",
+        "hi": "अवस्थाएँ",
+        "gu": "અવસ્થાઓ",
+        "ta": "நிலைகள்"
+      },
+      "prereq": [],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "States",
+          "hi": "अवस्थाएँ",
+          "gu": "અવસ્થાઓ",
+          "ta": "நிலைகள்"
+        },
+        "steps": [
+          {
+            "en": "Think of a freezer",
+            "hi": "फ्रीज़र याद करो",
+            "gu": "ફ્રીઝર યાદ કરો",
+            "ta": "உறைவிப்பானை நினை"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Think of a freezer",
+        "hi": "फ्रीज़र याद करो",
+        "gu": "ફ્રીઝર યાદ કરો",
+        "ta": "உறைவிப்பானை நினை"
+      },
+      "questions": [
+        {
+          "id": "states-water-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "Solid water?",
+            "hi": "ठोस जल?",
+            "gu": "ઘન પાણી?",
+            "ta": "திட நீர்?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": {
+                "en": "Ice",
+                "hi": "बर्फ",
+                "gu": "બરફ",
+                "ta": "பனி"
+              },
+              "value": "Ice",
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Rain",
+                "hi": "वर्षा",
+                "gu": "વરસાદ",
+                "ta": "மழை"
+              },
+              "value": "Rain",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Water vapor",
+                "hi": "जलवाष्प",
+                "gu": "જળવાષ્પ",
+                "ta": "நீராவி"
+              },
+              "value": "Water vapor",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Think of a freezer",
+            "hi": "फ्रीज़र याद करो",
+            "gu": "ફ્રીઝર યાદ કરો",
+            "ta": "உறைவிப்பானை நினை"
+          }
+        },
+        {
+          "id": "states-water-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "Water as a gas?",
+            "hi": "गैस रूप में जल?",
+            "gu": "વાયુરૂપ પાણી?",
+            "ta": "வாயு நிலையில் நீர்?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": {
+                "en": "Rain",
+                "hi": "वर्षा",
+                "gu": "વરસાદ",
+                "ta": "மழை"
+              },
+              "value": "Rain",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Water vapor",
+                "hi": "जलवाष्प",
+                "gu": "જળવાષ્પ",
+                "ta": "நீராவி"
+              },
+              "value": "Water vapor",
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Ice",
+                "hi": "बर्फ",
+                "gu": "બરફ",
+                "ta": "பனி"
+              },
+              "value": "Ice",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Think of a freezer",
+            "hi": "फ्रीज़र याद करो",
+            "gu": "ફ્રીઝર યાદ કરો",
+            "ta": "உறைவிப்பானை நினை"
+          }
+        },
+        {
+          "id": "states-water-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "Liquid water?",
+            "hi": "तरल जल?",
+            "gu": "પ્રવાહી પાણી?",
+            "ta": "திரவ நீர்?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": {
+                "en": "Ice",
+                "hi": "बर्फ",
+                "gu": "બરફ",
+                "ta": "பனி"
+              },
+              "value": "Ice",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Rain",
+                "hi": "वर्षा",
+                "gu": "વરસાદ",
+                "ta": "மழை"
+              },
+              "value": "Rain",
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Water vapor",
+                "hi": "जलवाष्प",
+                "gu": "જળવાષ્પ",
+                "ta": "நீராவி"
+              },
+              "value": "Water vapor",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Think of a freezer",
+            "hi": "फ्रीज़र याद करो",
+            "gu": "ફ્રીઝર યાદ કરો",
+            "ta": "உறைவிப்பானை நினை"
+          }
+        }
+      ]
+    },
+    {
+      "id": "evaporation",
+      "name": {
+        "en": "Evaporation",
+        "hi": "वाष्पीकरण",
+        "gu": "બાષ્પીભવન",
+        "ta": "ஆவியாதல்"
+      },
+      "prereq": [
+        "states-water"
+      ],
+      "goal": false,
+      "remedial": {
+        "title": {
+          "en": "Evaporation",
+          "hi": "वाष्पीकरण",
+          "gu": "બાષ્પીભવન",
+          "ta": "ஆவியாதல்"
+        },
+        "steps": [
+          {
+            "en": "Track changes of state",
+            "hi": "अवस्था में बदलाव देखो",
+            "gu": "અવસ્થા બદલાતી જુઓ",
+            "ta": "நிலை மாற்றத்தைக் கவனி"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Track changes of state",
+        "hi": "अवस्था में बदलाव देखो",
+        "gu": "અવસ્થા બદલાતી જુઓ",
+        "ta": "நிலை மாற்றத்தைக் கவனி"
+      },
+      "questions": [
+        {
+          "id": "evaporation-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "Drying clothes",
+            "hi": "कपड़े सूखना",
+            "gu": "કપડાં સુકાવાં",
+            "ta": "துணி உலர்தல்"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": {
+                "en": "Freezing",
+                "hi": "जमना",
+                "gu": "જામવું",
+                "ta": "உறைதல்"
+              },
+              "value": "Freezing",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Condensation",
+                "hi": "संघनन",
+                "gu": "ઘનીભવન",
+                "ta": "ஆவி சுருங்குதல்"
+              },
+              "value": "Condensation",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Evaporation",
+                "hi": "वाष्पीकरण",
+                "gu": "બાષ્પીભવન",
+                "ta": "ஆவியாதல்"
+              },
+              "value": "Evaporation",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Track changes of state",
+            "hi": "अवस्था में बदलाव देखो",
+            "gu": "અવસ્થા બદલાતી જુઓ",
+            "ta": "நிலை மாற்றத்தைக் கவனி"
+          }
+        },
+        {
+          "id": "evaporation-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "Liquid → gas",
+            "hi": "द्रव → गैस",
+            "gu": "પ્રવાહી → વાયુ",
+            "ta": "திரவம் → வாயு"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": {
+                "en": "Freezing",
+                "hi": "जमना",
+                "gu": "જામવું",
+                "ta": "உறைதல்"
+              },
+              "value": "Freezing",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Evaporation",
+                "hi": "वाष्पीकरण",
+                "gu": "બાષ્પીભવન",
+                "ta": "ஆவியாதல்"
+              },
+              "value": "Evaporation",
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Condensation",
+                "hi": "संघनन",
+                "gu": "ઘનીભવન",
+                "ta": "ஆவி சுருங்குதல்"
+              },
+              "value": "Condensation",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Track changes of state",
+            "hi": "अवस्था में बदलाव देखो",
+            "gu": "અવસ્થા બદલાતી જુઓ",
+            "ta": "நிலை மாற்றத்தைக் கவனி"
+          }
+        },
+        {
+          "id": "evaporation-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "Liquid → ice",
+            "hi": "द्रव → बर्फ",
+            "gu": "પ્રવાહી → બરફ",
+            "ta": "திரவம் → பனி"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": {
+                "en": "Evaporation",
+                "hi": "वाष्पीकरण",
+                "gu": "બાષ્પીભવન",
+                "ta": "ஆவியாதல்"
+              },
+              "value": "Evaporation",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Freezing",
+                "hi": "जमना",
+                "gu": "જામવું",
+                "ta": "உறைதல்"
+              },
+              "value": "Freezing",
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Condensation",
+                "hi": "संघनन",
+                "gu": "ઘનીભવન",
+                "ta": "ஆவி சுருங்குதல்"
+              },
+              "value": "Condensation",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Track changes of state",
+            "hi": "अवस्था में बदलाव देखो",
+            "gu": "અવસ્થા બદલાતી જુઓ",
+            "ta": "நிலை மாற்றத்தைக் கவனி"
+          }
+        }
+      ]
+    },
+    {
+      "id": "water-cycle",
+      "name": {
+        "en": "Water cycle",
+        "hi": "जल चक्र",
+        "gu": "જળચક્ર",
+        "ta": "நீர்ச் சுழற்சி"
+      },
+      "prereq": [
+        "evaporation"
+      ],
+      "goal": true,
+      "remedial": {
+        "title": {
+          "en": "Water cycle",
+          "hi": "जल चक्र",
+          "gu": "જળચક્ર",
+          "ta": "நீர்ச் சுழற்சி"
+        },
+        "steps": [
+          {
+            "en": "Follow water from sea to cloud",
+            "hi": "समुद्र से बादल तक सोचो",
+            "gu": "સમુદ્રથી વાદળ સુધી વિચારો",
+            "ta": "கடலிலிருந்து மேகம் வரை நினை"
+          }
+        ]
+      },
+      "teachTip": {
+        "en": "Follow water from sea to cloud",
+        "hi": "समुद्र से बादल तक सोचो",
+        "gu": "સમુદ્રથી વાદળ સુધી વિચારો",
+        "ta": "கடலிலிருந்து மேகம் வரை நினை"
+      },
+      "questions": [
+        {
+          "id": "water-cycle-1",
+          "difficulty": 1,
+          "stem": {
+            "en": "Sea → vapor",
+            "hi": "समुद्र → वाष्प",
+            "gu": "સમુદ્ર → વરાળ",
+            "ta": "கடல் → நீராவி"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": {
+                "en": "Condensation",
+                "hi": "संघनन",
+                "gu": "ઘનીભવન",
+                "ta": "ஆவி சுருங்குதல்"
+              },
+              "value": "Condensation",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Evaporation",
+                "hi": "वाष्पीकरण",
+                "gu": "બાષ્પીભવન",
+                "ta": "ஆவியாதல்"
+              },
+              "value": "Evaporation",
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Freezing",
+                "hi": "जमना",
+                "gu": "જામવું",
+                "ta": "உறைதல்"
+              },
+              "value": "Freezing",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Follow water from sea to cloud",
+            "hi": "समुद्र से बादल तक सोचो",
+            "gu": "સમુદ્રથી વાદળ સુધી વિચારો",
+            "ta": "கடலிலிருந்து மேகம் வரை நினை"
+          }
+        },
+        {
+          "id": "water-cycle-2",
+          "difficulty": 2,
+          "stem": {
+            "en": "Vapor → droplets",
+            "hi": "वाष्प → बूँदें",
+            "gu": "વરાળ → ટીપાં",
+            "ta": "நீராவி → துளிகள்"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": {
+                "en": "Freezing",
+                "hi": "जमना",
+                "gu": "જામવું",
+                "ta": "உறைதல்"
+              },
+              "value": "Freezing",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Evaporation",
+                "hi": "वाष्पीकरण",
+                "gu": "બાષ્પીભવન",
+                "ta": "ஆவியாதல்"
+              },
+              "value": "Evaporation",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Condensation",
+                "hi": "संघनन",
+                "gu": "ઘનીભવન",
+                "ta": "ஆவி சுருங்குதல்"
+              },
+              "value": "Condensation",
+              "correct": true
+            }
+          ],
+          "hint": {
+            "en": "Follow water from sea to cloud",
+            "hi": "समुद्र से बादल तक सोचो",
+            "gu": "સમુદ્રથી વાદળ સુધી વિચારો",
+            "ta": "கடலிலிருந்து மேகம் வரை நினை"
+          }
+        },
+        {
+          "id": "water-cycle-3",
+          "difficulty": 3,
+          "stem": {
+            "en": "Dew forms by…",
+            "hi": "ओस कैसे बनती है?",
+            "gu": "ઝાકળ કેવી રીતે બને છે?",
+            "ta": "பனித்துளி உருவாவது எப்படி?"
+          },
+          "visual": null,
+          "options": [
+            {
+              "text": {
+                "en": "Freezing",
+                "hi": "जमना",
+                "gu": "જામવું",
+                "ta": "உறைதல்"
+              },
+              "value": "Freezing",
+              "correct": false
+            },
+            {
+              "text": {
+                "en": "Condensation",
+                "hi": "संघनन",
+                "gu": "ઘનીભવન",
+                "ta": "ஆவி சுருங்குதல்"
+              },
+              "value": "Condensation",
+              "correct": true
+            },
+            {
+              "text": {
+                "en": "Evaporation",
+                "hi": "वाष्पीकरण",
+                "gu": "બાષ્પીભવન",
+                "ta": "ஆவியாதல்"
+              },
+              "value": "Evaporation",
+              "correct": false
+            }
+          ],
+          "hint": {
+            "en": "Follow water from sea to cloud",
+            "hi": "समुद्र से बादल तक सोचो",
+            "gu": "સમુદ્રથી વાદળ સુધી વિચારો",
+            "ta": "கடலிலிருந்து மேகம் வரை நினை"
+          }
+        }
+      ]
+    }
+  ]
+}

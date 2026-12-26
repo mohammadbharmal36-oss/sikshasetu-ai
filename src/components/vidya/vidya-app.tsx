@@ -55,7 +55,7 @@ export function VidyaApp() {
     setRealOnline(navigator.onLine);
 
     // register the service worker (PWA offline shell)
-    if ("serviceWorker" in navigator) {
+    if (process.env.NODE_ENV === "production" && "serviceWorker" in navigator) {
       navigator.serviceWorker
         .register("/sw.js")
         .then(() => setSwReady(true))

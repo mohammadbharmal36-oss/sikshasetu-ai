@@ -72,6 +72,9 @@ interface RawQuestion {
 // current concept is exhausted. Difficulty adapts live to the student's mastery
 // and recent results; output is a validated MCQ in the student's language.
 export async function POST(req: NextRequest) {
+  if (!process.env.OPENROUTER_API_KEY?.trim()) {
+    return NextResponse.json({ error: "AI is not configured" }, { status: 503 });
+  }
   let body: GenerateBody;
   try {
     body = (await req.json()) as GenerateBody;
